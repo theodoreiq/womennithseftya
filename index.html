@@ -1,0 +1,870 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Women's Safety Tamil Nadu | Awareness, Support & Emergency Help</title>
+<meta name="description" content="Women's Safety Tamil Nadu is a public awareness platform helping women and girls access emergency helplines, safety guidance, cyber safety tips, and support resources across Tamil Nadu.">
+<meta name="keywords" content="women safety Tamil Nadu, women helpline Tamil Nadu, women safety awareness, women rights Tamil Nadu, cyber safety for women, women support Tamil Nadu, student safety, workplace safety">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Manrope:wght@400;500;600;700;800&family=Noto+Sans+Tamil:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --deep-purple:#3A1247;
+    --violet:#6E2C8E;
+    --magenta:#C6338C;
+    --magenta-dark:#9E2470;
+    --pink-soft:#F7E9F3;
+    --bg-light:#FBF8FB;
+    --bg-panel:#F3E9F2;
+    --ink:#241A2E;
+    --ink-soft:#5B4E68;
+    --white:#FFFFFF;
+    --gold:#D8A233;
+    --line:#E7DCE6;
+    --radius-lg:22px;
+    --radius-md:14px;
+    --radius-sm:8px;
+    --shadow-soft:0 10px 30px rgba(58,18,71,0.08);
+    --shadow-strong:0 18px 45px rgba(58,18,71,0.18);
+    --ease:cubic-bezier(.22,.9,.32,1);
+  }
+  *{box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  @media (prefers-reduced-motion: reduce){
+    html{scroll-behavior:auto;}
+    *{animation-duration:0.001ms !important; animation-iteration-count:1 !important; transition-duration:0.001ms !important; scroll-behavior:auto !important;}
+  }
+  body{
+    margin:0;
+    font-family:'Manrope',sans-serif;
+    color:var(--ink);
+    background:var(--bg-light);
+    line-height:1.6;
+    overflow-x:hidden;
+  }
+  h1,h2,h3,.display{
+    font-family:'Fraunces',serif;
+    font-weight:600;
+    line-height:1.15;
+    margin:0 0 .5em;
+    letter-spacing:-0.01em;
+  }
+  [lang-ta]{ font-family:'Noto Sans Tamil','Manrope',sans-serif; }
+  p{margin:0 0 1em;color:var(--ink-soft);}
+  a{color:inherit;text-decoration:none;}
+  img{max-width:100%;display:block;}
+  ul{margin:0;padding:0;list-style:none;}
+  button{font-family:inherit;cursor:pointer;border:none;background:none;color:inherit;}
+  .container{max-width:1180px;margin:0 auto;padding:0 24px;}
+  .visually-hidden{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;}
+  .skip-link{position:absolute;left:12px;top:-60px;background:var(--deep-purple);color:#fff;padding:10px 16px;border-radius:8px;z-index:200;transition:top .2s var(--ease);}
+  .skip-link:focus{top:12px;}
+  :focus-visible{outline:3px solid var(--gold);outline-offset:2px;}
+
+  /* ---------- Buttons ---------- */
+  .btn{display:inline-flex;align-items:center;gap:8px;padding:14px 26px;border-radius:999px;font-weight:700;font-size:.98rem;transition:transform .25s var(--ease), box-shadow .25s var(--ease), background .25s var(--ease);}
+  .btn-primary{background:linear-gradient(135deg,var(--magenta),var(--magenta-dark));color:#fff;box-shadow:0 10px 24px rgba(198,51,140,0.35);}
+  .btn-primary:hover{transform:translateY(-2px);box-shadow:0 14px 30px rgba(198,51,140,0.45);}
+  .btn-secondary{background:#fff;color:var(--deep-purple);border:2px solid var(--deep-purple);}
+  .btn-secondary:hover{background:var(--deep-purple);color:#fff;transform:translateY(-2px);}
+  .btn-ghost{background:rgba(255,255,255,.15);color:#fff;border:1.5px solid rgba(255,255,255,.6);}
+  .btn-ghost:hover{background:rgba(255,255,255,.28);}
+  .btn-block{width:100%;justify-content:center;}
+
+  /* ---------- Header ---------- */
+  header{
+    position:sticky;top:0;z-index:100;background:rgba(251,248,251,0.85);
+    backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);
+    border-bottom:1px solid transparent;transition:box-shadow .3s var(--ease), border-color .3s var(--ease), background .3s var(--ease);
+  }
+  header.scrolled{box-shadow:0 6px 24px rgba(58,18,71,.10);border-color:var(--line);}
+  .nav-wrap{display:flex;align-items:center;justify-content:space-between;padding:14px 24px;max-width:1180px;margin:0 auto;gap:16px;}
+  .brand{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:700;font-size:1.18rem;color:var(--deep-purple);}
+  .brand-mark{width:38px;height:38px;flex-shrink:0;}
+  .brand-text-ta{display:block;font-size:.72rem;font-weight:600;color:var(--magenta);}
+  nav.primary-nav{display:flex;gap:28px;}
+  nav.primary-nav a{font-weight:600;font-size:.95rem;color:var(--ink);position:relative;padding:6px 0;}
+  nav.primary-nav a::after{content:"";position:absolute;left:0;bottom:0;height:2px;width:0;background:var(--magenta);transition:width .25s var(--ease);}
+  nav.primary-nav a:hover::after,nav.primary-nav a:focus-visible::after{width:100%;}
+  .header-actions{display:flex;align-items:center;gap:14px;}
+  .lang-toggle{display:flex;border:1.5px solid var(--line);border-radius:999px;overflow:hidden;font-size:.82rem;font-weight:700;}
+  .lang-toggle button{padding:7px 13px;color:var(--ink-soft);}
+  .lang-toggle button.active{background:var(--deep-purple);color:#fff;}
+  .emergency-btn-header{background:linear-gradient(135deg,#E23E5C,#B31E4D);color:#fff;padding:11px 20px;border-radius:999px;font-weight:800;font-size:.9rem;display:inline-flex;align-items:center;gap:8px;box-shadow:0 8px 20px rgba(179,30,77,.35);animation:pulseGlow 2.8s ease-in-out infinite;}
+  @keyframes pulseGlow{0%,100%{box-shadow:0 8px 20px rgba(179,30,77,.35);}50%{box-shadow:0 8px 26px rgba(179,30,77,.6);}}
+  .hamburger{display:none;width:42px;height:42px;border-radius:10px;align-items:center;justify-content:center;border:1.5px solid var(--line);}
+  .hamburger span, .hamburger span::before, .hamburger span::after{content:"";display:block;width:20px;height:2px;background:var(--ink);position:relative;transition:transform .25s var(--ease), opacity .25s var(--ease);}
+  .hamburger span::before{position:absolute;top:-6px;}
+  .hamburger span::after{position:absolute;top:6px;}
+  .hamburger.open span{background:transparent;}
+  .hamburger.open span::before{transform:translateY(6px) rotate(45deg);}
+  .hamburger.open span::after{transform:translateY(-6px) rotate(-45deg);}
+
+  .mobile-menu{display:none;position:fixed;inset:0;top:0;background:var(--deep-purple);z-index:99;padding:100px 28px 40px;overflow-y:auto;}
+  .mobile-menu.open{display:block;animation:fadeIn .25s var(--ease);}
+  @keyframes fadeIn{from{opacity:0;}to{opacity:1;}}
+  .mobile-menu a{display:block;color:#fff;font-size:1.4rem;font-family:'Fraunces',serif;padding:14px 0;border-bottom:1px solid rgba(255,255,255,.15);}
+  .mobile-menu .btn{margin-top:24px;}
+
+  /* ---------- Hero ---------- */
+  .hero{position:relative;padding:70px 0 90px;overflow:hidden;background:radial-gradient(120% 100% at 100% 0%, #F4E3F0 0%, var(--bg-light) 55%);}
+  .hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:56px;align-items:center;}
+  .eyebrow{display:inline-flex;align-items:center;gap:8px;background:var(--pink-soft);color:var(--magenta-dark);font-weight:700;font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;padding:8px 16px;border-radius:999px;margin-bottom:20px;}
+  .hero h1{font-size:clamp(2.2rem,4.4vw,3.4rem);color:var(--deep-purple);}
+  .hero h1 em{font-style:normal;color:var(--magenta);}
+  .hero .lede{font-size:1.12rem;max-width:46ch;color:var(--ink-soft);}
+  .hero-ctas{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px;}
+  .hero-trust{display:flex;gap:26px;margin-top:38px;flex-wrap:wrap;}
+  .hero-trust div{display:flex;align-items:center;gap:10px;font-weight:700;font-size:.88rem;color:var(--deep-purple);}
+  .hero-trust svg{width:20px;height:20px;stroke:var(--magenta);flex-shrink:0;}
+  .hero-visual{position:relative;}
+  .hero-visual .halo{position:absolute;inset:-6%;background:conic-gradient(from 210deg, var(--magenta), var(--gold), var(--violet), var(--magenta));border-radius:50%;filter:blur(2px);opacity:.5;animation:spin 22s linear infinite;}
+  @keyframes spin{to{transform:rotate(360deg);}}
+  .hero-visual .frame{position:relative;border-radius:50%;overflow:hidden;box-shadow:var(--shadow-strong);aspect-ratio:1/1;background:#fff;padding:10px;}
+  .hero-visual img{border-radius:50%;width:100%;height:100%;object-fit:cover;}
+  .hero-badge{position:absolute;background:#fff;border-radius:16px;box-shadow:var(--shadow-soft);padding:10px 14px;display:flex;align-items:center;gap:10px;font-weight:700;font-size:.8rem;color:var(--deep-purple);}
+  .hero-badge svg{width:18px;height:18px;stroke:var(--magenta);}
+  .badge-1{top:6%;left:-6%;}
+  .badge-2{bottom:10%;left:-4%;}
+  .badge-3{top:44%;right:-8%;}
+
+  /* ---------- Section shell ---------- */
+  section{padding:88px 0;}
+  .section-head{max-width:640px;margin:0 auto 48px;text-align:center;}
+  .section-head.left{margin:0 0 48px;text-align:left;}
+  .section-head .eyebrow{background:var(--pink-soft);}
+  .section-head h2{font-size:clamp(1.7rem,3vw,2.4rem);color:var(--deep-purple);}
+  .section-head p{max-width:52ch;margin-left:auto;margin-right:auto;}
+  .section-head.left p{margin-left:0;}
+  .reveal{opacity:0;transform:translateY(22px);transition:opacity .7s var(--ease), transform .7s var(--ease);}
+  .reveal.in-view{opacity:1;transform:translateY(0);}
+
+  /* ---------- Emergency section ---------- */
+  #emergency{
+    background:linear-gradient(160deg,var(--deep-purple) 0%, var(--violet) 55%, var(--magenta-dark) 100%);
+    color:#fff;position:relative;
+  }
+  #emergency::before{content:"";position:absolute;inset:0;background:radial-gradient(60% 50% at 15% 10%, rgba(255,255,255,.08), transparent);}
+  #emergency .section-head h2{color:#fff;}
+  #emergency .section-head p{color:rgba(255,255,255,.78);}
+  #emergency .eyebrow{background:rgba(255,255,255,.15);color:#fff;}
+  .emergency-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:18px;position:relative;}
+  .emergency-card{background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.22);border-radius:var(--radius-md);padding:24px 20px;text-align:center;transition:transform .3s var(--ease), background .3s var(--ease);}
+  .emergency-card:hover{transform:translateY(-6px);background:rgba(255,255,255,.16);}
+  .emergency-number{display:block;font-family:'Fraunces',serif;font-size:2.1rem;font-weight:700;color:#fff;}
+  .emergency-label{display:block;font-size:.85rem;font-weight:700;color:rgba(255,255,255,.85);margin-top:4px;}
+  .emergency-call{display:inline-flex;align-items:center;gap:6px;margin-top:14px;font-size:.78rem;font-weight:700;background:#fff;color:var(--magenta-dark);padding:8px 14px;border-radius:999px;}
+  .emergency-note{margin-top:28px;text-align:center;font-size:.85rem;color:rgba(255,255,255,.65);}
+
+  /* mobile fixed bar */
+  .mobile-emergency-bar{display:none;position:fixed;bottom:0;left:0;right:0;z-index:98;background:linear-gradient(135deg,#E23E5C,#B31E4D);}
+  .mobile-emergency-bar a{display:flex;align-items:center;justify-content:center;gap:10px;padding:16px;color:#fff;font-weight:800;letter-spacing:.02em;}
+
+  /* ---------- Safety topics cards ---------- */
+  .card-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(255px,1fr));gap:24px;}
+  .topic-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius-lg);padding:30px 26px;transition:transform .3s var(--ease), box-shadow .3s var(--ease), border-color .3s var(--ease);}
+  .topic-card:hover{transform:translateY(-6px);box-shadow:var(--shadow-strong);border-color:transparent;}
+  .topic-icon{width:52px;height:52px;border-radius:14px;background:var(--pink-soft);display:flex;align-items:center;justify-content:center;margin-bottom:18px;}
+  .topic-icon svg{width:26px;height:26px;stroke:var(--magenta-dark);}
+  .topic-card h3{font-size:1.15rem;color:var(--deep-purple);}
+  .topic-card p{font-size:.92rem;margin-bottom:16px;}
+  .learn-more{font-weight:700;font-size:.85rem;color:var(--magenta-dark);display:inline-flex;align-items:center;gap:6px;}
+  .learn-more svg{width:14px;height:14px;transition:transform .25s var(--ease);}
+  .topic-card:hover .learn-more svg{transform:translateX(4px);}
+
+  /* ---------- Awareness ---------- */
+  #awareness{background:var(--bg-panel);}
+  .awareness-feature{display:grid;grid-template-columns:.9fr 1.1fr;gap:48px;align-items:center;margin-bottom:64px;}
+  .awareness-feature.reverse{grid-template-columns:1.1fr .9fr;}
+  .awareness-feature.reverse .awareness-media{order:2;}
+  .awareness-media{border-radius:var(--radius-lg);overflow:hidden;box-shadow:var(--shadow-strong);position:relative;background:#111;}
+  .awareness-media img{width:100%;height:100%;object-fit:cover;}
+  .awareness-media .caption{position:absolute;left:0;right:0;bottom:0;padding:18px 20px;background:linear-gradient(0deg, rgba(0,0,0,.72), transparent);color:#fff;font-size:.85rem;font-weight:600;}
+  .awareness-text .eyebrow{background:#fff;}
+  .awareness-text h3{font-size:1.6rem;color:var(--deep-purple);}
+  .accordion{border-top:1px solid var(--line);}
+  .accordion-item{border-bottom:1px solid var(--line);}
+  .accordion-trigger{width:100%;display:flex;justify-content:space-between;align-items:center;padding:18px 4px;text-align:left;font-weight:700;font-size:1rem;color:var(--deep-purple);}
+  .accordion-trigger svg{width:18px;height:18px;flex-shrink:0;transition:transform .3s var(--ease);}
+  .accordion-item.open .accordion-trigger svg{transform:rotate(45deg);}
+  .accordion-panel{max-height:0;overflow:hidden;transition:max-height .35s var(--ease);}
+  .accordion-panel-inner{padding:0 4px 18px;font-size:.94rem;color:var(--ink-soft);}
+
+  .cta-banner{margin-top:20px;border-radius:var(--radius-lg);overflow:hidden;display:grid;grid-template-columns:.85fr 1.15fr;box-shadow:var(--shadow-strong);}
+  .cta-banner img{height:100%;width:100%;object-fit:cover;object-position:center;}
+  .cta-banner-text{background:linear-gradient(150deg,var(--deep-purple),var(--magenta-dark));color:#fff;padding:44px 40px;display:flex;flex-direction:column;justify-content:center;gap:12px;}
+  .cta-banner-text h3{color:#fff;font-size:1.7rem;}
+  .cta-banner-text p{color:rgba(255,255,255,.85);}
+
+  /* ---------- Rights ---------- */
+  .rights-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:22px;}
+  .rights-card{background:#fff;border-radius:var(--radius-md);padding:26px;border-left:4px solid var(--magenta);box-shadow:var(--shadow-soft);}
+  .rights-card h3{font-size:1.05rem;color:var(--deep-purple);margin-bottom:8px;}
+  .rights-card p{font-size:.9rem;margin:0;}
+  .disclaimer-box{margin-top:32px;background:var(--pink-soft);border-radius:var(--radius-md);padding:22px 26px;font-size:.87rem;color:var(--ink-soft);display:flex;gap:14px;align-items:flex-start;}
+  .disclaimer-box svg{width:22px;height:22px;stroke:var(--magenta-dark);flex-shrink:0;margin-top:2px;}
+
+  /* ---------- Cyber safety ---------- */
+  #cyber-safety{background:var(--deep-purple);color:#fff;position:relative;overflow:hidden;}
+  #cyber-safety::after{content:"";position:absolute;width:520px;height:520px;border-radius:50%;background:radial-gradient(circle,rgba(198,51,140,.35),transparent 70%);top:-160px;right:-160px;}
+  #cyber-safety .section-head h2{color:#fff;}
+  #cyber-safety .section-head p{color:rgba(255,255,255,.75);}
+  #cyber-safety .eyebrow{background:rgba(255,255,255,.15);color:#fff;}
+  .cyber-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;position:relative;}
+  .cyber-card{background:rgba(255,255,255,.06);border:1px solid rgba(255,255,255,.14);border-radius:var(--radius-md);padding:24px;transition:background .3s var(--ease), transform .3s var(--ease);}
+  .cyber-card:hover{background:rgba(255,255,255,.12);transform:translateY(-4px);}
+  .cyber-card svg{width:24px;height:24px;stroke:var(--gold);margin-bottom:12px;}
+  .cyber-card h3{font-size:1rem;color:#fff;margin-bottom:6px;}
+  .cyber-card p{font-size:.86rem;color:rgba(255,255,255,.72);margin:0;}
+
+  /* ---------- Support ---------- */
+  .support-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px;}
+  .support-card{display:block;background:#fff;border-radius:var(--radius-md);padding:26px;border:1px solid var(--line);transition:transform .3s var(--ease), box-shadow .3s var(--ease);}
+  .support-card:hover{transform:translateY(-5px);box-shadow:var(--shadow-strong);}
+  .support-card .tag{display:inline-block;font-size:.72rem;font-weight:800;letter-spacing:.03em;text-transform:uppercase;color:var(--magenta-dark);background:var(--pink-soft);padding:5px 11px;border-radius:999px;margin-bottom:12px;}
+  .support-card h3{font-size:1.05rem;color:var(--deep-purple);margin-bottom:6px;}
+  .support-card p{font-size:.88rem;margin:0;}
+  .support-card .arrow{margin-top:14px;font-weight:700;font-size:.85rem;color:var(--magenta-dark);}
+
+  /* ---------- District ---------- */
+  #districts{background:var(--bg-panel);}
+  .district-select-wrap{max-width:560px;margin:0 auto 32px;}
+  select#district-select{width:100%;padding:16px 20px;border-radius:999px;border:2px solid var(--line);background:#fff;font-weight:700;font-size:1rem;color:var(--deep-purple);appearance:none;background-image:url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" fill="none" stroke="%233A1247" stroke-width="2" viewBox="0 0 24 24"><path d="M6 9l6 6 6-6"/></svg>');background-repeat:no-repeat;background-position:right 20px center;background-size:18px;}
+  .district-result{margin-top:24px;background:#fff;border-radius:var(--radius-md);padding:26px;box-shadow:var(--shadow-soft);display:none;}
+  .district-result.show{display:block;animation:fadeIn .3s var(--ease);}
+  .district-result h3{color:var(--deep-purple);font-size:1.1rem;}
+
+  /* ---------- Footer ---------- */
+  footer{background:var(--ink);color:rgba(255,255,255,.75);padding:64px 0 28px;}
+  .footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px;margin-bottom:40px;}
+  .footer-brand{display:flex;align-items:center;gap:10px;font-family:'Fraunces',serif;font-weight:700;color:#fff;font-size:1.15rem;margin-bottom:14px;}
+  .footer-brand svg{width:30px;height:30px;}
+  footer h4{color:#fff;font-size:.85rem;text-transform:uppercase;letter-spacing:.05em;margin-bottom:16px;}
+  footer ul li{margin-bottom:10px;}
+  footer a{font-size:.9rem;color:rgba(255,255,255,.68);transition:color .2s;}
+  footer a:hover{color:#fff;}
+  .footer-emergency li{font-weight:700;color:#fff;}
+  .footer-bottom{border-top:1px solid rgba(255,255,255,.12);padding-top:24px;display:flex;justify-content:space-between;flex-wrap:wrap;gap:14px;font-size:.8rem;}
+  .footer-bottom a{margin-right:16px;}
+
+  .back-to-top{position:fixed;right:22px;bottom:22px;width:48px;height:48px;border-radius:50%;background:var(--deep-purple);color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:var(--shadow-strong);opacity:0;visibility:hidden;transform:translateY(10px);transition:all .3s var(--ease);z-index:80;}
+  .back-to-top.show{opacity:1;visibility:visible;transform:translateY(0);}
+  .back-to-top svg{width:20px;height:20px;}
+
+  /* ---------- Responsive ---------- */
+  @media (max-width:980px){
+    .hero-grid{grid-template-columns:1fr;}
+    .hero-visual{order:-1;max-width:340px;margin:0 auto;}
+    .awareness-feature,.awareness-feature.reverse{grid-template-columns:1fr;}
+    .awareness-feature.reverse .awareness-media{order:0;}
+    .cta-banner{grid-template-columns:1fr;}
+    .cta-banner img{height:220px;}
+    .footer-grid{grid-template-columns:1fr 1fr;}
+  }
+  @media (max-width:760px){
+    nav.primary-nav,.header-actions .lang-toggle{display:none;}
+    .hamburger{display:flex;}
+    .emergency-btn-header{display:none;}
+    body{padding-bottom:64px;}
+    .mobile-emergency-bar{display:block;}
+    section{padding:60px 0;}
+    .hero{padding:44px 0 60px;}
+    .hero-ctas .btn{width:100%;justify-content:center;}
+    .hero-trust{gap:16px;}
+    .footer-grid{grid-template-columns:1fr;gap:28px;}
+    .footer-bottom{flex-direction:column;}
+  }
+  @media (max-width:420px){
+    .container{padding:0 18px;}
+    .hero h1{font-size:1.85rem;}
+  }
+</style>
+</head>
+<body>
+
+<a href="#main" class="skip-link">Skip to main content</a>
+
+<!-- ================= HEADER ================= -->
+<header id="site-header">
+  <div class="nav-wrap">
+    <a href="#home" class="brand">
+      <svg class="brand-mark" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+        <path d="M24 4 6 10v12c0 12 7.6 19.6 18 22 10.4-2.4 18-10 18-22V10L24 4Z" fill="#6E2C8E"/>
+        <path d="M24 4 6 10v12c0 12 7.6 19.6 18 22" fill="#C6338C" fill-opacity="0.55"/>
+        <path d="M24 13c-4 0-6 3.4-4.6 6.8.9 2.2 3 3.5 4.6 5.2 1.6-1.7 3.7-3 4.6-5.2C29.9 16.4 28 13 24 13Z" fill="#fff"/>
+      </svg>
+      <span>
+        <span data-en="Women Safety Tamil Nadu" data-ta="தமிழ்நாடு பெண்கள் பாதுகாப்பு">Women Safety Tamil Nadu</span>
+        <span class="brand-text-ta" lang-ta>பெண்கள் பாதுகாப்பு · விழிப்புணர்வு</span>
+      </span>
+    </a>
+
+    <nav class="primary-nav" aria-label="Primary">
+      <a href="#home" data-en="Home" data-ta="முகப்பு">Home</a>
+      <a href="#emergency" data-en="Emergency Help" data-ta="அவசர உதவி">Emergency Help</a>
+      <a href="#safety-tips" data-en="Safety Tips" data-ta="பாதுகாப்பு குறிப்புகள்">Safety Tips</a>
+      <a href="#awareness" data-en="Awareness" data-ta="விழிப்புணர்வு">Awareness</a>
+      <a href="#rights" data-en="Women's Rights" data-ta="பெண்கள் உரிமைகள்">Women's Rights</a>
+      <a href="#cyber-safety" data-en="Cyber Safety" data-ta="இணைய பாதுகாப்பு">Cyber Safety</a>
+      <a href="#support" data-en="Support" data-ta="ஆதரவு">Support</a>
+    </nav>
+
+    <div class="header-actions">
+      <div class="lang-toggle" role="group" aria-label="Language selector">
+        <button type="button" class="active" data-lang="en">EN</button>
+        <button type="button" data-lang="ta">தமிழ்</button>
+      </div>
+      <a href="#emergency" class="emergency-btn-header">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" aria-hidden="true"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 2.9a2 2 0 0 1-.4 2.1L8 10a16 16 0 0 0 6 6l1.3-1.4a2 2 0 0 1 2.1-.4c.9.4 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+        <span data-en="Emergency Help" data-ta="அவசர உதவி">Emergency Help</span>
+      </a>
+      <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false" aria-controls="mobile-menu">
+        <span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- ================= MOBILE MENU ================= -->
+<div class="mobile-menu" id="mobile-menu">
+  <a href="#home" data-en="Home" data-ta="முகப்பு">Home</a>
+  <a href="#emergency" data-en="Emergency Help" data-ta="அவசர உதவி">Emergency Help</a>
+  <a href="#safety-tips" data-en="Safety Tips" data-ta="பாதுகாப்பு குறிப்புகள்">Safety Tips</a>
+  <a href="#awareness" data-en="Awareness" data-ta="விழிப்புணர்வு">Awareness</a>
+  <a href="#rights" data-en="Women's Rights" data-ta="பெண்கள் உரிமைகள்">Women's Rights</a>
+  <a href="#cyber-safety" data-en="Cyber Safety" data-ta="இணைய பாதுகாப்பு">Cyber Safety</a>
+  <a href="#support" data-en="Support" data-ta="ஆதரவு">Support</a>
+  <a href="#emergency" class="btn btn-primary btn-block" data-en="🚨 Get Emergency Help" data-ta="🚨 அவசர உதவி பெறுக">🚨 Get Emergency Help</a>
+</div>
+
+<main id="main">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="home">
+  <div class="container hero-grid">
+    <div class="hero-copy">
+      <span class="eyebrow" data-en="Tamil Nadu · Public Awareness Platform" data-ta="தமிழ்நாடு · பொதுமக்கள் விழிப்புணர்வு தளம்">Tamil Nadu · Public Awareness Platform</span>
+      <h1 data-en="Women's Safety Starts With <em>Awareness</em>" data-ta="பெண்கள் பாதுகாப்பு தொடங்குவது <em>விழிப்புணர்வில்</em>">Women's Safety Starts With <em>Awareness</em></h1>
+      <p class="lede" data-en="Know your rights. Stay aware. Find support when you need it. A trusted space with verified helplines, safety guidance and resources for every woman in Tamil Nadu." data-ta="உங்கள் உரிமைகளை அறியுங்கள். விழிப்புடன் இருங்கள். தேவைப்படும்போது ஆதரவைப் பெறுங்கள். தமிழ்நாட்டில் உள்ள ஒவ்வொரு பெண்ணுக்கும் சரிபார்க்கப்பட்ட உதவி எண்கள் மற்றும் வளங்களுடன் கூடிய நம்பகமான தளம்.">Know your rights. Stay aware. Find support when you need it. A trusted space with verified helplines, safety guidance and resources for every woman in Tamil Nadu.</p>
+      <div class="hero-ctas">
+        <a href="#emergency" class="btn btn-primary">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 2.9a2 2 0 0 1-.4 2.1L8 10a16 16 0 0 0 6 6l1.3-1.4a2 2 0 0 1 2.1-.4c.9.4 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+          <span data-en="Get Emergency Help" data-ta="அவசர உதவி பெறுக">Get Emergency Help</span>
+        </a>
+        <a href="#safety-tips" class="btn btn-secondary" data-en="Explore Safety Tips" data-ta="பாதுகாப்பு குறிப்புகளைப் பார்க்க">Explore Safety Tips</a>
+      </div>
+      <div class="hero-trust">
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 3 4 6v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg><span data-en="Verified Helplines" data-ta="சரிபார்க்கப்பட்ட உதவி எண்கள்">Verified Helplines</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M17 20h5v-1a4 4 0 0 0-3-3.87M9 20H4v-1a4 4 0 0 1 3-3.87m5-9.13a4 4 0 1 1 0 8 4 4 0 0 1 0-8Zm-3.13 6.29a4 4 0 1 0-4.87-4.88M17.13 9.13a4 4 0 1 1 4.87 4.88"/></svg><span data-en="Built for All Women" data-ta="அனைத்து பெண்களுக்கும்">Built for All Women</span></div>
+        <div><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="M2 17l10 5 10-5M2 12l10 5 10-5"/></svg><span data-en="Free & Confidential" data-ta="இலவசம் & ரகசியம்">Free & Confidential</span></div>
+      </div>
+    </div>
+    <div class="hero-visual reveal">
+      <div class="halo" aria-hidden="true"></div>
+      <div class="frame">
+        <img src="home page.png" alt="Illustration of women of different ages and roles in Tamil Nadu — a student, a professional, a schoolgirl — protected under a shield symbol, representing safety and empowerment." width="640" height="640">
+      </div>
+      <div class="hero-badge badge-1"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 2.9a2 2 0 0 1-.4 2.1L8 10a16 16 0 0 0 6 6l1.3-1.4a2 2 0 0 1 2.1-.4c.9.4 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg><span data-en="24×7 Helpline" data-ta="24×7 உதவி எண்">24×7 Helpline</span></div>
+      <div class="hero-badge badge-2"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-4.35-9.5-9C.5 8 3 4 7 4c2 0 3.5 1 5 2.5C13.5 5 15 4 17 4c4 0 6.5 4 4.5 8-2.5 4.65-9.5 9-9.5 9Z"/></svg><span data-en="Made With Care" data-ta="அக்கறையுடன் உருவாக்கப்பட்டது">Made With Care</span></div>
+      <div class="hero-badge badge-3"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 2 3 6v6c0 5.5 3.8 9.7 9 11 5.2-1.3 9-5.5 9-11V6l-9-4Z"/></svg><span data-en="Community Support" data-ta="சமூக ஆதரவு">Community Support</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EMERGENCY ================= -->
+<section id="emergency">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="Verified Emergency Numbers" data-ta="சரிபார்க்கப்பட்ட அவசர எண்கள்">Verified Emergency Numbers</span>
+      <h2 data-en="Help Is One Call Away" data-ta="உதவி ஒரு அழைப்பு தொலைவில் உள்ளது">Help Is One Call Away</h2>
+      <p data-en="Tap any number below to call directly. These are official public emergency helplines available across Tamil Nadu and India." data-ta="நேரடியாக அழைக்க கீழே உள்ள எண்ணை தட்டவும். இவை தமிழ்நாடு மற்றும் இந்தியா முழுவதும் கிடைக்கும் அதிகாரப்பூர்வ அவசர உதவி எண்கள்.">Tap any number below to call directly. These are official public emergency helplines available across Tamil Nadu and India.</p>
+    </div>
+    <div class="emergency-grid reveal">
+      <div class="emergency-card">
+        <span class="emergency-number">112</span>
+        <span class="emergency-label" data-en="National Emergency" data-ta="தேசிய அவசரநிலை">National Emergency</span>
+        <a class="emergency-call" href="tel:112">📞 <span data-en="Call Now" data-ta="இப்போது அழைக்க">Call Now</span></a>
+      </div>
+      <div class="emergency-card">
+        <span class="emergency-number">181</span>
+        <span class="emergency-label" data-en="Women Helpline" data-ta="பெண்கள் உதவி எண்">Women Helpline</span>
+        <a class="emergency-call" href="tel:181">📞 <span data-en="Call Now" data-ta="இப்போது அழைக்க">Call Now</span></a>
+      </div>
+      <div class="emergency-card">
+        <span class="emergency-number">100</span>
+        <span class="emergency-label" data-en="Police" data-ta="காவல்துறை">Police</span>
+        <a class="emergency-call" href="tel:100">📞 <span data-en="Call Now" data-ta="இப்போது அழைக்க">Call Now</span></a>
+      </div>
+      <div class="emergency-card">
+        <span class="emergency-number">108</span>
+        <span class="emergency-label" data-en="Ambulance" data-ta="ஆம்புலன்ஸ்">Ambulance</span>
+        <a class="emergency-call" href="tel:108">📞 <span data-en="Call Now" data-ta="இப்போது அழைக்க">Call Now</span></a>
+      </div>
+      <div class="emergency-card">
+        <span class="emergency-number">101</span>
+        <span class="emergency-label" data-en="Fire & Rescue" data-ta="தீயணைப்பு & மீட்பு">Fire & Rescue</span>
+        <a class="emergency-call" href="tel:101">📞 <span data-en="Call Now" data-ta="இப்போது அழைக்க">Call Now</span></a>
+      </div>
+      <div class="emergency-card">
+        <span class="emergency-number">1098</span>
+        <span class="emergency-label" data-en="Child Helpline" data-ta="குழந்தைகள் உதவி எண்">Child Helpline</span>
+        <a class="emergency-call" href="tel:1098">📞 <span data-en="Call Now" data-ta="இப்போது அழைக்க">Call Now</span></a>
+      </div>
+      <div class="emergency-card">
+        <span class="emergency-number">1930</span>
+        <span class="emergency-label" data-en="Cyber Crime Helpline" data-ta="இணைய குற்றம் உதவி எண்">Cyber Crime Helpline</span>
+        <a class="emergency-call" href="tel:1930">📞 <span data-en="Call Now" data-ta="இப்போது அழைக்க">Call Now</span></a>
+      </div>
+    </div>
+    <p class="emergency-note" data-en="These are official national helplines. For state and district-specific resources, see the Tamil Nadu Resources section below." data-ta="இவை அதிகாரப்பூர்வ தேசிய உதவி எண்கள். மாநில மற்றும் மாவட்ட வளங்களுக்கு கீழே உள்ள தமிழ்நாடு வளங்கள் பகுதியைப் பார்க்கவும்.">These are official national helplines. For state and district-specific resources, see the Tamil Nadu Resources section below.</p>
+  </div>
+</section>
+
+<!-- ================= SAFETY TOPICS ================= -->
+<section id="safety-tips">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="Guidance For Every Situation" data-ta="ஒவ்வொரு சூழ்நிலைக்கும் வழிகாட்டுதல்">Guidance For Every Situation</span>
+      <h2 data-en="Safety Tips & Topics" data-ta="பாதுகாப்பு குறிப்புகள் & தலைப்புகள்">Safety Tips & Topics</h2>
+      <p data-en="Practical, easy-to-follow guidance for personal safety, travel, campus life and the workplace." data-ta="தனிப்பட்ட பாதுகாப்பு, பயணம், கல்லூரி வாழ்க்கை மற்றும் பணியிடத்திற்கான நடைமுறை வழிகாட்டுதல்.">Practical, easy-to-follow guidance for personal safety, travel, campus life and the workplace.</p>
+    </div>
+    <div class="card-grid reveal" id="topics-grid">
+      <div class="topic-card">
+        <div class="topic-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 3 4 6v6c0 5 3.4 8.8 8 10 4.6-1.2 8-5 8-10V6l-8-3Z"/></svg></div>
+        <h3 data-en="Personal Safety" data-ta="தனிப்பட்ட பாதுகாப்பு">Personal Safety</h3>
+        <p data-en="Stay alert in public spaces, trust your instincts, and keep emergency contacts within easy reach." data-ta="பொது இடங்களில் விழிப்புடன் இருங்கள், உங்கள் உள்ளுணர்வை நம்புங்கள், அவசர தொடர்புகளை எளிதில் அணுகக்கூடியதாக வையுங்கள்.">Stay alert in public spaces, trust your instincts, and keep emergency contacts within easy reach.</p>
+        <a href="#emergency" class="learn-more"><span data-en="Learn More" data-ta="மேலும் அறிக">Learn More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg></div>
+        <h3 data-en="Travel Safety" data-ta="பயண பாதுகாப்பு">Travel Safety</h3>
+        <p data-en="Share your live location with someone you trust, use verified transport, and avoid isolated routes at night." data-ta="நீங்கள் நம்பும் ஒருவருடன் உங்கள் நேரடி இருப்பிடத்தைப் பகிரவும், சரிபார்க்கப்பட்ட போக்குவரத்தைப் பயன்படுத்தவும், இரவில் தனிமையான வழிகளைத் தவிர்க்கவும்.">Share your live location with someone you trust, use verified transport, and avoid isolated routes at night.</p>
+        <a href="#emergency" class="learn-more"><span data-en="Learn More" data-ta="மேலும் அறிக">Learn More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M22 10 12 4 2 10l10 6 10-6Z"/><path d="M6 12v5c0 1.5 2.5 3 6 3s6-1.5 6-3v-5"/></svg></div>
+        <h3 data-en="Student Safety" data-ta="மாணவர் பாதுகாப்பு">Student Safety</h3>
+        <p data-en="Know your campus support cell, report ragging or harassment early, and travel to and from college in groups when possible." data-ta="உங்கள் கல்லூரி ஆதரவு பிரிவை அறிந்து கொள்ளுங்கள், ரேகிங் அல்லது துன்புறுத்தலை முன்கூட்டியே புகாரளிக்கவும், முடிந்தால் குழுவாக பயணிக்கவும்.">Know your campus support cell, report ragging or harassment early, and travel to and from college in groups when possible.</p>
+        <a href="#rights" class="learn-more"><span data-en="Learn More" data-ta="மேலும் அறிக">Learn More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a4 4 0 0 1 8 0v2"/></svg></div>
+        <h3 data-en="Workplace Safety" data-ta="பணியிட பாதுகாப்பு">Workplace Safety</h3>
+        <p data-en="Every workplace must have a POSH Internal Committee. Know how to raise a complaint and who to approach." data-ta="ஒவ்வொரு பணியிடத்திலும் POSH உள் குழு இருக்க வேண்டும். புகார் அளிப்பது எப்படி என்பதையும் யாரை அணுகுவது என்பதையும் அறிந்து கொள்ளுங்கள்.">Every workplace must have a POSH Internal Committee. Know how to raise a complaint and who to approach.</p>
+        <a href="#rights" class="learn-more"><span data-en="Learn More" data-ta="மேலும் அறிக">Learn More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg></div>
+        <h3 data-en="Domestic Violence" data-ta="குடும்ப வன்முறை">Domestic Violence</h3>
+        <p data-en="Domestic violence is never acceptable. Confidential support and protection options are available — you are not alone." data-ta="குடும்ப வன்முறை ஒருபோதும் ஏற்றுக்கொள்ளத்தக்கது அல்ல. ரகசியமான ஆதரவும் பாதுகாப்பு விருப்பங்களும் கிடைக்கின்றன — நீங்கள் தனியாக இல்லை.">Domestic violence is never acceptable. Confidential support and protection options are available — you are not alone.</p>
+        <a href="#awareness" class="learn-more"><span data-en="Learn More" data-ta="மேலும் அறிக">Learn More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="m12 2 2.9 6.3L22 9l-5 4.9L18.2 21 12 17.6 5.8 21 7 13.9 2 9l7.1-.7L12 2Z"/></svg></div>
+        <h3 data-en="Sexual Harassment" data-ta="பாலியல் துன்புறுத்தல்">Sexual Harassment</h3>
+        <p data-en="Unwanted comments, touch, or attention are harassment. Learn how to document incidents and where to report them." data-ta="தேவையற்ற கருத்துக்கள், தொடுதல் அல்லது கவனம் துன்புறுத்தல் ஆகும். சம்பவங்களை பதிவு செய்வது எப்படி, எங்கு புகாரளிப்பது என்பதை அறியுங்கள்.">Unwanted comments, touch, or attention are harassment. Learn how to document incidents and where to report them.</p>
+        <a href="#rights" class="learn-more"><span data-en="Learn More" data-ta="மேலும் அறிக">Learn More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 2v4M16 2v4M4 10h16"/></svg></div>
+        <h3 data-en="Cyber Safety" data-ta="இணைய பாதுகாப்பு">Cyber Safety</h3>
+        <p data-en="Protect your accounts, spot fake profiles, and understand how to report online harassment." data-ta="உங்கள் கணக்குகளைப் பாதுகாக்கவும், போலி சுயவிவரங்களைக் கண்டறியவும், ஆன்லைன் துன்புறுத்தலை புகாரளிப்பது எப்படி என்பதைப் புரிந்து கொள்ளவும்.">Protect your accounts, spot fake profiles, and understand how to report online harassment.</p>
+        <a href="#cyber-safety" class="learn-more"><span data-en="Learn More" data-ta="மேலும் அறிக">Learn More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+      <div class="topic-card">
+        <div class="topic-icon"><svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="3"/><path d="M12 2v3M12 19v3M4.2 4.2l2.1 2.1M17.7 17.7l2.1 2.1M2 12h3M19 12h3M4.2 19.8l2.1-2.1M17.7 6.3l2.1-2.1"/></svg></div>
+        <h3 data-en="Stalking Awareness" data-ta="பின்தொடர்தல் விழிப்புணர்வு">Stalking Awareness</h3>
+        <p data-en="Repeated unwanted following, messaging or watching is stalking — and it is a punishable offence. Keep records and report it." data-ta="மீண்டும் மீண்டும் தேவையற்ற பின்தொடர்தல், செய்தி அனுப்புதல் அல்லது கண்காணிப்பது பின்தொடர்தல் ஆகும் — இது தண்டனைக்குரிய குற்றம். பதிவுகளை வைத்து புகாரளிக்கவும்.">Repeated unwanted following, messaging or watching is stalking — and it is a punishable offence. Keep records and report it.</p>
+        <a href="#rights" class="learn-more"><span data-en="Learn More" data-ta="மேலும் அறிக">Learn More</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= AWARENESS ================= -->
+<section id="awareness">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="Understanding & Empowerment" data-ta="புரிதல் & அதிகாரமளித்தல்">Understanding & Empowerment</span>
+      <h2 data-en="Awareness Saves Lives" data-ta="விழிப்புணர்வு உயிர்களைக் காக்கிறது">Awareness Saves Lives</h2>
+      <p data-en="Recognising the signs early, knowing your rights, and speaking up are the strongest tools we have." data-ta="ஆரம்பத்திலேயே அறிகுறிகளை அடையாளம் காண்பது, உங்கள் உரிமைகளை அறிவது, குரல் கொடுப்பது ஆகியவை நம்மிடம் உள்ள வலிமையான கருவிகள்.">Recognising the signs early, knowing your rights, and speaking up are the strongest tools we have.</p>
+    </div>
+
+    <div class="awareness-feature reveal">
+      <div class="awareness-media">
+        <img src="img2.png" alt="Artwork symbolising a woman being silenced, representing the hidden nature of abuse and the importance of recognising warning signs." loading="lazy">
+        <div class="caption" data-en="Abuse often hides in silence. Recognising the signs is the first step to breaking free." data-ta="வன்முறை பெரும்பாலும் மௌனத்தில் மறைந்திருக்கும். அறிகுறிகளை அடையாளம் காண்பதே விடுபடுவதற்கான முதல் படி.">Abuse often hides in silence. Recognising the signs is the first step to breaking free.</div>
+      </div>
+      <div class="awareness-text">
+        <span class="eyebrow" data-en="Know The Signs" data-ta="அறிகுறிகளை அறிக">Know The Signs</span>
+        <h3 data-en="Warning Signs Aren't Always Obvious" data-ta="எச்சரிக்கை அறிகுறிகள் எப்போதும் தெளிவாக இருக்காது">Warning Signs Aren't Always Obvious</h3>
+        <p data-en="Controlling behaviour, constant monitoring, isolation from friends and family, threats, and put-downs are all forms of abuse — even without physical violence. If something feels wrong, it's worth talking to someone you trust." data-ta="கட்டுப்படுத்தும் நடத்தை, தொடர்ந்த கண்காணிப்பு, நண்பர்கள் மற்றும் குடும்பத்தினரிடமிருந்து தனிமைப்படுத்துதல், அச்சுறுத்தல்கள் மற்றும் இழிவுபடுத்துதல் ஆகியவை உடல் ரீதியான வன்முறை இல்லாமலேயே வன்முறையின் வடிவங்கள். ஏதேனும் தவறாக உணர்ந்தால், நீங்கள் நம்பும் ஒருவரிடம் பேசுவது நல்லது.">Controlling behaviour, constant monitoring, isolation from friends and family, threats, and put-downs are all forms of abuse — even without physical violence. If something feels wrong, it's worth talking to someone you trust.</p>
+        <a href="#support" class="btn btn-secondary" data-en="Find Support" data-ta="ஆதரவைக் கண்டறியவும்">Find Support</a>
+      </div>
+    </div>
+
+    <div class="awareness-feature reverse reveal">
+      <div class="awareness-media">
+        <img src="img1.png" alt="Poster reading 'End Violence Against Women — now is the time' with a raised hand symbolising a stop signal." loading="lazy">
+      </div>
+      <div class="awareness-text">
+        <span class="eyebrow" data-en="Speak Up" data-ta="குரல் கொடுங்கள்">Speak Up</span>
+        <h3 data-en="Silence Protects No One" data-ta="மௌனம் யாரையும் காக்காது">Silence Protects No One</h3>
+        <p data-en="Reporting an incident — to a trusted adult, a helpline, or the police — is not overreacting. It's how patterns are stopped before they escalate. Every report matters, even if it feels small." data-ta="ஒரு சம்பவத்தை நம்பகமான பெரியவரிடம், உதவி எண்ணிற்கு அல்லது காவல்துறையிடம் புகாரளிப்பது அதிகப்படியான எதிர்வினை அல்ல. அது வளர்வதற்கு முன் நிறுத்துவதற்கான வழி. ஒவ்வொரு புகாரும் முக்கியமானது, அது சிறியதாக தோன்றினாலும்.">Reporting an incident — to a trusted adult, a helpline, or the police — is not overreacting. It's how patterns are stopped before they escalate. Every report matters, even if it feels small.</p>
+        <div class="accordion" id="awareness-accordion">
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false"><span data-en="Know Your Rights" data-ta="உங்கள் உரிமைகளை அறிக">Know Your Rights</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="accordion-panel"><div class="accordion-panel-inner" data-en="Every woman has the right to safety, dignity, and to seek help without judgement — at home, at work, online and in public spaces." data-ta="ஒவ்வொரு பெண்ணுக்கும் பாதுகாப்பு, கண்ணியம் மற்றும் தீர்ப்பின்றி உதவியை நாடும் உரிமை உள்ளது — வீட்டில், பணியில், ஆன்லைனில் மற்றும் பொது இடங்களில்." data-ta-wrap>Every woman has the right to safety, dignity, and to seek help without judgement — at home, at work, online and in public spaces.</div></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false"><span data-en="Stay Safe Online" data-ta="ஆன்லைனில் பாதுகாப்பாக இருங்கள்">Stay Safe Online</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="accordion-panel"><div class="accordion-panel-inner" data-en="Limit what you share publicly, verify unknown contacts, and never feel pressured to send personal photos or information." data-ta="பொதுவில் நீங்கள் பகிர்வதைக் கட்டுப்படுத்துங்கள், தெரியாத தொடர்புகளை சரிபார்க்கவும், தனிப்பட்ட புகைப்படங்கள் அல்லது தகவல்களை அனுப்ப ஒருபோதும் அழுத்தம் உணராதீர்கள்.">Limit what you share publicly, verify unknown contacts, and never feel pressured to send personal photos or information.</div></div>
+          </div>
+          <div class="accordion-item">
+            <button class="accordion-trigger" aria-expanded="false"><span data-en="Find Support" data-ta="ஆதரவைக் கண்டறியவும்">Find Support</span> <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 5v14M5 12h14"/></svg></button>
+            <div class="accordion-panel"><div class="accordion-panel-inner" data-en="Helplines, counsellors, and support organisations exist so you never have to face a difficult situation alone." data-ta="உதவி எண்கள், ஆலோசகர்கள் மற்றும் ஆதரவு அமைப்புகள் உள்ளன, எனவே நீங்கள் ஒருபோதும் ஒரு கடினமான சூழ்நிலையை தனியாக எதிர்கொள்ள வேண்டியதில்லை.">Helplines, counsellors, and support organisations exist so you never have to face a difficult situation alone.</div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= WOMEN'S RIGHTS ================= -->
+<section id="rights">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="General Awareness Information" data-ta="பொது விழிப்புணர்வு தகவல்">General Awareness Information</span>
+      <h2 data-en="Women's Rights" data-ta="பெண்கள் உரிமைகள்">Women's Rights</h2>
+      <p data-en="A general overview of protections every woman should be aware of. This is awareness information, not legal advice." data-ta="ஒவ்வொரு பெண்ணும் அறிந்திருக்க வேண்டிய பாதுகாப்புகளின் பொதுவான கண்ணோட்டம். இது விழிப்புணர்வு தகவல், சட்ட ஆலோசனை அல்ல.">A general overview of protections every woman should be aware of. This is awareness information, not legal advice.</p>
+    </div>
+    <div class="rights-grid reveal">
+      <div class="rights-card">
+        <h3 data-en="Protection From Harassment" data-ta="துன்புறுத்தலில் இருந்து பாதுகாப்பு">Protection From Harassment</h3>
+        <p data-en="Women have the right to move freely and live without fear of harassment in public and private spaces." data-ta="பொது மற்றும் தனியார் இடங்களில் துன்புறுத்தல் அச்சமின்றி சுதந்திரமாக நடமாட பெண்களுக்கு உரிமை உண்டு.">Women have the right to move freely and live without fear of harassment in public and private spaces.</p>
+      </div>
+      <div class="rights-card">
+        <h3 data-en="Domestic Violence Awareness" data-ta="குடும்ப வன்முறை விழிப்புணர்வு">Domestic Violence Awareness</h3>
+        <p data-en="Protection from domestic violence laws exist to safeguard women from abuse within the home and family." data-ta="வீட்டிலும் குடும்பத்திலும் உள்ள துன்புறுத்தலில் இருந்து பெண்களைப் பாதுகாக்க குடும்ப வன்முறையில் இருந்து பாதுகாப்பு சட்டங்கள் உள்ளன.">Protection from domestic violence laws exist to safeguard women from abuse within the home and family.</p>
+      </div>
+      <div class="rights-card">
+        <h3 data-en="Workplace Harassment (POSH)" data-ta="பணியிட துன்புறுத்தல் (POSH)">Workplace Harassment (POSH)</h3>
+        <p data-en="Workplaces are legally required to have an Internal Committee to address complaints of sexual harassment." data-ta="பாலியல் துன்புறுத்தல் புகார்களை நிவர்த்தி செய்ய பணியிடங்கள் சட்டப்பூர்வமாக ஒரு உள் குழுவை வைத்திருக்க வேண்டும்.">Workplaces are legally required to have an Internal Committee to address complaints of sexual harassment.</p>
+      </div>
+      <div class="rights-card">
+        <h3 data-en="Cybercrime Protection" data-ta="இணைய குற்ற பாதுகாப்பு">Cybercrime Protection</h3>
+        <p data-en="Online harassment, image abuse, and cyberstalking are punishable offences that can be reported to cybercrime authorities." data-ta="ஆன்லைன் துன்புறுத்தல், படம் தொடர்பான துஷ்பிரயோகம் மற்றும் இணைய பின்தொடர்தல் ஆகியவை இணைய குற்ற அதிகாரிகளிடம் புகாரளிக்கக்கூடிய தண்டனைக்குரிய குற்றங்கள்.">Online harassment, image abuse, and cyberstalking are punishable offences that can be reported to cybercrime authorities.</p>
+      </div>
+      <div class="rights-card">
+        <h3 data-en="Right To Seek Help" data-ta="உதவி நாடும் உரிமை">Right To Seek Help</h3>
+        <p data-en="Every woman has the right to approach the police, helplines, and support services without fear or shame." data-ta="ஒவ்வொரு பெண்ணுக்கும் அச்சமோ வெட்கமோ இல்லாமல் காவல்துறை, உதவி எண்கள் மற்றும் ஆதரவு சேவைகளை அணுகும் உரிமை உண்டு.">Every woman has the right to approach the police, helplines, and support services without fear or shame.</p>
+      </div>
+      <div class="rights-card">
+        <h3 data-en="Right To Safety & Dignity" data-ta="பாதுகாப்பு & கண்ணிய உரிமை">Right To Safety & Dignity</h3>
+        <p data-en="Every woman is entitled to live and work with dignity, free from violence, coercion, and discrimination." data-ta="ஒவ்வொரு பெண்ணும் வன்முறை, வற்புறுத்தல் மற்றும் பாகுபாடு இல்லாமல் கண்ணியத்துடன் வாழவும் பணியாற்றவும் உரிமை உண்டு.">Every woman is entitled to live and work with dignity, free from violence, coercion, and discrimination.</p>
+      </div>
+    </div>
+    <div class="disclaimer-box reveal">
+      <svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 9v4M12 17h.01M10.3 3.9 2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+      <p style="margin:0" data-en="This section provides general awareness information only and is not legal advice. For guidance specific to your situation, please consult a lawyer, the police, or a recognised women's support organisation." data-ta="இந்தப் பகுதி பொதுவான விழிப்புணர்வு தகவலை மட்டுமே வழங்குகிறது, சட்ட ஆலோசனை அல்ல. உங்கள் சூழ்நிலைக்கு ஏற்ற வழிகாட்டுதலுக்கு, ஒரு வழக்கறிஞர், காவல்துறை அல்லது அங்கீகரிக்கப்பட்ட பெண்கள் ஆதரவு அமைப்பை அணுகவும்.">This section provides general awareness information only and is not legal advice. For guidance specific to your situation, please consult a lawyer, the police, or a recognised women's support organisation.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CYBER SAFETY ================= -->
+<section id="cyber-safety">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="Digital Wellbeing" data-ta="டிஜிட்டல் நல்வாழ்வு">Digital Wellbeing</span>
+      <h2 data-en="Cyber Safety" data-ta="இணைய பாதுகாப்பு">Cyber Safety</h2>
+      <p data-en="The internet should feel safe too. Simple habits go a long way in protecting your privacy and peace of mind." data-ta="இணையமும் பாதுகாப்பாக உணர வேண்டும். எளிய பழக்கங்கள் உங்கள் தனியுரிமை மற்றும் மன அமைதியைப் பாதுகாக்க பெரிதும் உதவும்.">The internet should feel safe too. Simple habits go a long way in protecting your privacy and peace of mind.</p>
+    </div>
+    <div class="cyber-grid reveal">
+      <div class="cyber-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M18 6 6 18M6 6l12 12"/></svg>
+        <h3 data-en="Online Harassment" data-ta="ஆன்லைன் துன்புறுத்தல்">Online Harassment</h3>
+        <p data-en="Block, report, and save evidence of abusive messages or comments — don't engage." data-ta="துஷ்பிரயோக செய்திகள் அல்லது கருத்துக்களை தடுக்கவும், புகாரளிக்கவும், சான்றுகளை சேமிக்கவும் — பதிலளிக்க வேண்டாம்.">Block, report, and save evidence of abusive messages or comments — don't engage.</p>
+      </div>
+      <div class="cyber-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="8" r="4"/><path d="M4 21v-1a8 8 0 0 1 16 0v1"/><path d="m17 8 2 2 3-3"/></svg>
+        <h3 data-en="Fake Profiles" data-ta="போலி சுயவிவரங்கள்">Fake Profiles</h3>
+        <p data-en="Be cautious of profiles with little history, mismatched photos, or requests to move chats off-platform quickly." data-ta="குறைந்த வரலாறு, பொருந்தாத புகைப்படங்கள் அல்லது விரைவாக அரட்டையை மற்ற தளத்திற்கு மாற்றும் கோரிக்கைகள் கொண்ட சுயவிவரங்கள் குறித்து எச்சரிக்கையாக இருங்கள்.">Be cautious of profiles with little history, mismatched photos, or requests to move chats off-platform quickly.</p>
+      </div>
+      <div class="cyber-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2 3 6v6c0 5.5 3.8 9.7 9 11 5.2-1.3 9-5.5 9-11V6l-9-4Z"/></svg>
+        <h3 data-en="Cyberbullying" data-ta="இணைய கொடுமைப்படுத்தல்">Cyberbullying</h3>
+        <p data-en="Repeated online targeting is bullying, not banter. It's okay to mute, block and step away." data-ta="மீண்டும் மீண்டும் ஆன்லைனில் இலக்கு வைப்பது கொடுமைப்படுத்தல், நகைச்சுவை அல்ல. முடக்கவும், தடுக்கவும், விலகவும் தயங்க வேண்டாம்.">Repeated online targeting is bullying, not banter. It's okay to mute, block and step away.</p>
+      </div>
+      <div class="cyber-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><rect x="3" y="11" width="18" height="10" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+        <h3 data-en="Password Security" data-ta="கடவுச்சொல் பாதுகாப்பு">Password Security</h3>
+        <p data-en="Use long, unique passwords for each account and never share them, even with someone you trust." data-ta="ஒவ்வொரு கணக்கிற்கும் நீளமான, தனித்துவமான கடவுச்சொற்களைப் பயன்படுத்தவும், நீங்கள் நம்பும் ஒருவருடன் கூட அவற்றைப் பகிர வேண்டாம்.">Use long, unique passwords for each account and never share them, even with someone you trust.</p>
+      </div>
+      <div class="cyber-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M9 12 11 14 15 10"/><circle cx="12" cy="12" r="9"/></svg>
+        <h3 data-en="Two-Factor Authentication" data-ta="இரு-காரணி அங்கீகாரம்">Two-Factor Authentication</h3>
+        <p data-en="Turn on 2FA wherever possible — it stops most account takeovers even if your password leaks." data-ta="முடிந்தவரை 2FA-ஐ இயக்கவும் — உங்கள் கடவுச்சொல் கசிந்தாலும் இது பெரும்பாலான கணக்கு கையகப்படுத்தல்களை நிறுத்துகிறது.">Turn on 2FA wherever possible — it stops most account takeovers even if your password leaks.</p>
+      </div>
+      <div class="cyber-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 9v4M12 17h.01M10.3 3.9 2 18a2 2 0 0 0 1.7 3h16.6a2 2 0 0 0 1.7-3L13.7 3.9a2 2 0 0 0-3.4 0Z"/></svg>
+        <h3 data-en="Suspicious Links" data-ta="சந்தேகத்திற்குரிய இணைப்புகள்">Suspicious Links</h3>
+        <p data-en="Don't click links from unknown numbers or accounts promising prizes, jobs, or urgent requests." data-ta="பரிசுகள், வேலைகள் அல்லது அவசர கோரிக்கைகளை உறுதியளிக்கும் தெரியாத எண்கள் அல்லது கணக்குகளிலிருந்து வரும் இணைப்புகளை கிளிக் செய்ய வேண்டாம்.">Don't click links from unknown numbers or accounts promising prizes, jobs, or urgent requests.</p>
+      </div>
+      <div class="cyber-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M12 2 3 6v6c0 5.5 3.8 9.7 9 11 5.2-1.3 9-5.5 9-11V6l-9-4Z"/><path d="M9 12l2 2 4-4"/></svg>
+        <h3 data-en="Protect Personal Information" data-ta="தனிப்பட்ட தகவலைப் பாதுகாக்கவும்">Protect Personal Information</h3>
+        <p data-en="Limit what strangers can see — your location, daily routine, school or workplace, and family details." data-ta="அந்நியர்கள் பார்க்கக்கூடியதை கட்டுப்படுத்துங்கள் — உங்கள் இருப்பிடம், தினசரி வழக்கம், பள்ளி அல்லது பணியிடம், குடும்ப விவரங்கள்.">Limit what strangers can see — your location, daily routine, school or workplace, and family details.</p>
+      </div>
+      <div class="cyber-card">
+        <svg viewBox="0 0 24 24" fill="none" stroke-width="2" stroke-linecap="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6 19.8 19.8 0 0 1-3.1-8.7A2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .3 2 .7 2.9a2 2 0 0 1-.4 2.1L8 10a16 16 0 0 0 6 6l1.3-1.4a2 2 0 0 1 2.1-.4c.9.4 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+        <h3 data-en="Report To Cyber Crime" data-ta="இணைய குற்றத்திற்கு புகாரளிக்கவும்">Report To Cyber Crime</h3>
+        <p data-en="Serious online threats or abuse can be reported to the National Cyber Crime Helpline at 1930." data-ta="தீவிரமான ஆன்லைன் அச்சுறுத்தல்கள் அல்லது துஷ்பிரயோகத்தை தேசிய இணைய குற்ற உதவி எண்ணான 1930-க்கு புகாரளிக்கலாம்.">Serious online threats or abuse can be reported to the National Cyber Crime Helpline at 1930.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= SUPPORT ================= -->
+<section id="support">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="We're Here For You" data-ta="நாங்கள் உங்களுக்காக இருக்கிறோம்">We're Here For You</span>
+      <h2 data-en="Need Support?" data-ta="ஆதரவு தேவையா?">Need Support?</h2>
+      <p data-en="Choose what best describes your situation and we'll point you to the right resource." data-ta="உங்கள் சூழ்நிலையை சிறப்பாக விவரிப்பதைத் தேர்ந்தெடுக்கவும், சரியான வளத்திற்கு உங்களை வழிநடத்துவோம்.">Choose what best describes your situation and we'll point you to the right resource.</p>
+    </div>
+    <div class="support-grid reveal">
+      <a href="#emergency" class="support-card">
+        <span class="tag" data-en="Urgent" data-ta="அவசரம்">Urgent</span>
+        <h3 data-en="I Am In Immediate Danger" data-ta="நான் உடனடி ஆபத்தில் இருக்கிறேன்">I Am In Immediate Danger</h3>
+        <p data-en="Call the national emergency number 112 or the women's helpline 181 right now." data-ta="இப்போதே தேசிய அவசர எண் 112 அல்லது பெண்கள் உதவி எண் 181-ஐ அழைக்கவும்.">Call the national emergency number 112 or the women's helpline 181 right now.</p>
+        <span class="arrow" data-en="Go to Emergency Help →" data-ta="அவசர உதவிக்குச் செல்க →">Go to Emergency Help →</span>
+      </a>
+      <a href="#awareness" class="support-card">
+        <span class="tag" data-en="Harassment" data-ta="துன்புறுத்தல்">Harassment</span>
+        <h3 data-en="I Am Experiencing Harassment" data-ta="நான் துன்புறுத்தலை எதிர்கொள்கிறேன்">I Am Experiencing Harassment</h3>
+        <p data-en="Learn how to recognise it, document it, and get confidential support." data-ta="அதை எப்படி அடையாளம் காண்பது, ஆவணப்படுத்துவது மற்றும் ரகசிய ஆதரவைப் பெறுவது எப்படி என்பதை அறியுங்கள்.">Learn how to recognise it, document it, and get confidential support.</p>
+        <span class="arrow" data-en="Go to Safety & Support →" data-ta="பாதுகாப்பு & ஆதரவுக்குச் செல்க →">Go to Safety & Support →</span>
+      </a>
+      <a href="#awareness" class="support-card">
+        <span class="tag" data-en="Home" data-ta="வீடு">Home</span>
+        <h3 data-en="I Am Facing Domestic Violence" data-ta="நான் குடும்ப வன்முறையை எதிர்கொள்கிறேன்">I Am Facing Domestic Violence</h3>
+        <p data-en="You deserve to feel safe at home. Explore confidential support resources." data-ta="வீட்டில் பாதுகாப்பாக உணர நீங்கள் தகுதியானவர். ரகசிய ஆதரவு வளங்களை ஆராயுங்கள்.">You deserve to feel safe at home. Explore confidential support resources.</p>
+        <span class="arrow" data-en="Go to Support Resources →" data-ta="ஆதரவு வளங்களுக்குச் செல்க →">Go to Support Resources →</span>
+      </a>
+      <a href="#cyber-safety" class="support-card">
+        <span class="tag" data-en="Online" data-ta="ஆன்லைன்">Online</span>
+        <h3 data-en="I Am Being Harassed Online" data-ta="நான் ஆன்லைனில் துன்புறுத்தப்படுகிறேன்">I Am Being Harassed Online</h3>
+        <p data-en="Protect your accounts and learn how to report abuse to the cyber crime helpline." data-ta="உங்கள் கணக்குகளைப் பாதுகாக்கவும், இணைய குற்ற உதவி எண்ணிற்கு துஷ்பிரயோகத்தை புகாரளிப்பது எப்படி என்பதை அறியவும்.">Protect your accounts and learn how to report abuse to the cyber crime helpline.</p>
+        <span class="arrow" data-en="Go to Cyber Safety →" data-ta="இணைய பாதுகாப்புக்குச் செல்க →">Go to Cyber Safety →</span>
+      </a>
+      <a href="#rights" class="support-card">
+        <span class="tag" data-en="Legal" data-ta="சட்டம்">Legal</span>
+        <h3 data-en="I Need Legal Information" data-ta="எனக்கு சட்டத் தகவல் தேவை">I Need Legal Information</h3>
+        <p data-en="Read general awareness information about your rights and protections." data-ta="உங்கள் உரிமைகள் மற்றும் பாதுகாப்புகள் பற்றிய பொது விழிப்புணர்வு தகவலைப் படியுங்கள்.">Read general awareness information about your rights and protections.</p>
+        <span class="arrow" data-en="Go to Women's Rights →" data-ta="பெண்கள் உரிமைகளுக்குச் செல்க →">Go to Women's Rights →</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ================= DISTRICTS ================= -->
+<section id="districts">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow" data-en="Tamil Nadu" data-ta="தமிழ்நாடு">Tamil Nadu</span>
+      <h2 data-en="Find District-Level Resources" data-ta="மாவட்ட வள தகவல்களைக் கண்டறியவும்">Find District-Level Resources</h2>
+      <p data-en="Select your district for a quick reminder of where to turn. For local police stations and organisations, always verify current details with 181 or 112." data-ta="எங்கு செல்வது என்பதற்கான விரைவு நினைவூட்டலுக்கு உங்கள் மாவட்டத்தைத் தேர்ந்தெடுக்கவும். உள்ளூர் காவல் நிலையங்கள் மற்றும் அமைப்புகளுக்கு, 181 அல்லது 112 மூலம் தற்போதைய விவரங்களை எப்போதும் சரிபார்க்கவும்.">Select your district for a quick reminder of where to turn. For local police stations and organisations, always verify current details with 181 or 112.</p>
+    </div>
+    <div class="district-select-wrap reveal">
+      <select id="district-select" aria-label="Select your district">
+        <option value="" data-en="Select District" data-ta="மாவட்டத்தைத் தேர்ந்தெடுக்கவும்">Select District</option>
+        <option value="Chennai">Chennai</option>
+        <option value="Coimbatore">Coimbatore</option>
+        <option value="Madurai">Madurai</option>
+        <option value="Salem">Salem</option>
+        <option value="Tiruchirappalli">Tiruchirappalli</option>
+        <option value="Tirunelveli">Tirunelveli</option>
+        <option value="Vellore">Vellore</option>
+        <option value="Erode">Erode</option>
+      </select>
+      <div class="district-result" id="district-result">
+        <h3 id="district-name"></h3>
+        <p data-en="For emergencies in this district, call 112 (Police/Emergency) or 181 (Women Helpline) — these numbers connect you to the nearest available responders. For district-specific One Stop Centres or women's police stations, confirm current contact details by calling 181." data-ta="இந்த மாவட்டத்தில் அவசரநிலைகளுக்கு, 112 (காவல்/அவசரநிலை) அல்லது 181 (பெண்கள் உதவி எண்) ஐ அழைக்கவும் — இவை உங்களை அருகிலுள்ள பதிலளிப்பாளர்களுடன் இணைக்கும். மாவட்ட வாரியான One Stop Centres அல்லது பெண்கள் காவல் நிலையங்களுக்கு, 181-ஐ அழைத்து தற்போதைய தொடர்பு விவரங்களை உறுதிப்படுத்தவும்.">For emergencies in this district, call 112 (Police/Emergency) or 181 (Women Helpline) — these numbers connect you to the nearest available responders. For district-specific One Stop Centres or women's police stations, confirm current contact details by calling 181.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= FOOTER ================= -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="footer-brand">
+          <svg viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+            <path d="M24 4 6 10v12c0 12 7.6 19.6 18 22 10.4-2.4 18-10 18-22V10L24 4Z" fill="#6E2C8E"/>
+            <path d="M24 13c-4 0-6 3.4-4.6 6.8.9 2.2 3 3.5 4.6 5.2 1.6-1.7 3.7-3 4.6-5.2C29.9 16.4 28 13 24 13Z" fill="#fff"/>
+          </svg>
+          <span data-en="Women Safety Tamil Nadu" data-ta="தமிழ்நாடு பெண்கள் பாதுகாப்பு">Women Safety Tamil Nadu</span>
+        </div>
+        <p style="max-width:32ch;font-size:.88rem" data-en="A public awareness platform helping women across Tamil Nadu access emergency help, safety guidance and support resources." data-ta="தமிழ்நாடு முழுவதும் உள்ள பெண்கள் அவசர உதவி, பாதுகாப்பு வழிகாட்டுதல் மற்றும் ஆதரவு வளங்களை அணுக உதவும் பொதுமக்கள் விழிப்புணர்வு தளம்.">A public awareness platform helping women across Tamil Nadu access emergency help, safety guidance and support resources.</p>
+      </div>
+      <div>
+        <h4 data-en="Quick Links" data-ta="விரைவு இணைப்புகள்">Quick Links</h4>
+        <ul>
+          <li><a href="#home" data-en="Home" data-ta="முகப்பு">Home</a></li>
+          <li><a href="#emergency" data-en="Emergency Help" data-ta="அவசர உதவி">Emergency Help</a></li>
+          <li><a href="#safety-tips" data-en="Safety Tips" data-ta="பாதுகாப்பு குறிப்புகள்">Safety Tips</a></li>
+          <li><a href="#awareness" data-en="Awareness" data-ta="விழிப்புணர்வு">Awareness</a></li>
+          <li><a href="#rights" data-en="Women's Rights" data-ta="பெண்கள் உரிமைகள்">Women's Rights</a></li>
+          <li><a href="#cyber-safety" data-en="Cyber Safety" data-ta="இணைய பாதுகாப்பு">Cyber Safety</a></li>
+          <li><a href="#support" data-en="Support" data-ta="ஆதரவு">Support</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Emergency" data-ta="அவசரநிலை">Emergency</h4>
+        <ul class="footer-emergency">
+          <li><a href="tel:112">112 — <span data-en="Emergency" data-ta="அவசரநிலை">Emergency</span></a></li>
+          <li><a href="tel:181">181 — <span data-en="Women Helpline" data-ta="பெண்கள் உதவி எண்">Women Helpline</span></a></li>
+          <li><a href="tel:108">108 — <span data-en="Ambulance" data-ta="ஆம்புலன்ஸ்">Ambulance</span></a></li>
+          <li><a href="tel:1930">1930 — <span data-en="Cyber Crime" data-ta="இணைய குற்றம்">Cyber Crime</span></a></li>
+        </ul>
+      </div>
+      <div>
+        <h4 data-en="Legal" data-ta="சட்டம்">Legal</h4>
+        <ul>
+          <li><a href="#" data-en="Privacy Policy" data-ta="தனியுரிமைக் கொள்கை">Privacy Policy</a></li>
+          <li><a href="#" data-en="Terms of Use" data-ta="பயன்பாட்டு விதிமுறைகள்">Terms of Use</a></li>
+          <li><a href="#" data-en="Disclaimer" data-ta="மறுப்பு">Disclaimer</a></li>
+          <li><a href="#" data-en="Contact" data-ta="தொடர்பு">Contact</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p style="margin:0" data-en="© 2026 Women Safety Tamil Nadu. This is an awareness platform, not a government agency or law enforcement body. In an emergency, always call 112." data-ta="© 2026 தமிழ்நாடு பெண்கள் பாதுகாப்பு. இது ஒரு விழிப்புணர்வு தளம், அரசு நிறுவனம் அல்லது சட்ட அமலாக்க அமைப்பு அல்ல. அவசரகாலத்தில், எப்போதும் 112-ஐ அழைக்கவும்.">© 2026 Women Safety Tamil Nadu. This is an awareness platform, not a government agency or law enforcement body. In an emergency, always call 112.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- Mobile fixed emergency bar -->
+<div class="mobile-emergency-bar">
+  <a href="#emergency"><span aria-hidden="true">🚨</span> <span data-en="GET HELP NOW" data-ta="இப்போது உதவி பெறுக">GET HELP NOW</span></a>
+</div>
+
+<button class="back-to-top" id="back-to-top" aria-label="Back to top">
+  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 19V5M5 12l7-7 7 7"/></svg>
+</button>
+
+<script>
+(function(){
+  "use strict";
+
+  /* Sticky header shadow */
+  var header = document.getElementById('site-header');
+  var backToTop = document.getElementById('back-to-top');
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY;
+    header.classList.toggle('scrolled', y > 8);
+    backToTop.classList.toggle('show', y > 500);
+  }, {passive:true});
+
+  backToTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+  });
+
+  /* Mobile menu */
+  var hamburger = document.getElementById('hamburger');
+  var mobileMenu = document.getElementById('mobile-menu');
+  function closeMenu(){
+    hamburger.classList.remove('open');
+    hamburger.setAttribute('aria-expanded','false');
+    mobileMenu.classList.remove('open');
+  }
+  hamburger.addEventListener('click', function(){
+    var open = mobileMenu.classList.toggle('open');
+    hamburger.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileMenu.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', closeMenu);
+  });
+
+  /* Accordion */
+  document.querySelectorAll('.accordion-trigger').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var item = btn.closest('.accordion-item');
+      var panel = item.querySelector('.accordion-panel');
+      var isOpen = item.classList.contains('open');
+      // close siblings within same accordion
+      item.parentElement.querySelectorAll('.accordion-item.open').forEach(function(openItem){
+        if(openItem !== item){
+          openItem.classList.remove('open');
+          openItem.querySelector('.accordion-trigger').setAttribute('aria-expanded','false');
+          openItem.querySelector('.accordion-panel').style.maxHeight = null;
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        btn.setAttribute('aria-expanded','false');
+        panel.style.maxHeight = null;
+      } else {
+        item.classList.add('open');
+        btn.setAttribute('aria-expanded','true');
+        panel.style.maxHeight = panel.scrollHeight + 'px';
+      }
+    });
+  });
+
+  /* Scroll reveal */
+  var revealEls = document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(entry){
+        if(entry.isIntersecting){
+          entry.target.classList.add('in-view');
+          io.unobserve(entry.target);
+        }
+      });
+    }, {threshold:0.12});
+    revealEls.forEach(function(el){ io.observe(el); });
+  } else {
+    revealEls.forEach(function(el){ el.classList.add('in-view'); });
+  }
+
+  /* Language switcher */
+  var langButtons = document.querySelectorAll('.lang-toggle button');
+  function setLanguage(lang){
+    document.documentElement.setAttribute('lang', lang === 'ta' ? 'ta' : 'en');
+    document.querySelectorAll('[data-en]').forEach(function(el){
+      var text = lang === 'ta' ? (el.getAttribute('data-ta') || el.getAttribute('data-en')) : el.getAttribute('data-en');
+      el.innerHTML = text;
+      if(lang === 'ta'){ el.setAttribute('lang-ta',''); } else { el.removeAttribute('lang-ta'); }
+    });
+    langButtons.forEach(function(b){ b.classList.toggle('active', b.dataset.lang === lang); });
+  }
+  langButtons.forEach(function(btn){
+    btn.addEventListener('click', function(){ setLanguage(btn.dataset.lang); });
+  });
+
+  /* District selector */
+  var districtSelect = document.getElementById('district-select');
+  var districtResult = document.getElementById('district-result');
+  var districtName = document.getElementById('district-name');
+  districtSelect.addEventListener('change', function(){
+    if(this.value){
+      districtName.textContent = this.value + ' District';
+      districtResult.classList.add('show');
+    } else {
+      districtResult.classList.remove('show');
+    }
+  });
+
+})();
+</script>
+
+</body>
+</html>
